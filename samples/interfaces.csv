@@ -1,0 +1,5 @@
+device,interface,status,utilization_pct,errors
+lab-sw1,Gi0/1,up,42,0
+lab-sw1,Gi0/2,down,0,0
+lab-r1,Gi0/0,up,93,4
+lab-r1,Gi0/1,up,50,150
